@@ -11,6 +11,7 @@
 [ext_resource type="Texture2D" uid="uid://dryr13necfuwj" path="res://assets/sprites/buho_caminando_ala_levantada_1.png" id="5_cewxj"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_u5bk5"]
+radius = 12.369317
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_u5bk5"]
 animations = [{

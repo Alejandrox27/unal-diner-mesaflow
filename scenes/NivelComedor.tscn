@@ -2,18 +2,29 @@
 
 [ext_resource type="Script" uid="uid://c1rd2r8eo605q" path="res://scripts/services/GestorComedor.gd" id="1_y5xhu"]
 [ext_resource type="PackedScene" uid="uid://cjqteyqvhmuu6" path="res://scenes/Mesero.tscn" id="2_3mdyf"]
+[ext_resource type="Texture2D" uid="uid://b7dpf8fjusw0p" path="res://assets/fondos/FondoAgrarias.jpeg" id="2_k05xc"]
 [ext_resource type="AudioStream" uid="uid://cymnv1mw20l8l" path="res://assets/audio/MUSICA_INGAME.mp3" id="3_2ts2s"]
 [ext_resource type="AudioStream" uid="uid://bvvvrdos5g6rt" path="res://assets/audio/efecto-sonido-efectuar-comida.wav" id="4_kv5xa"]
 [ext_resource type="AudioStream" uid="uid://cpndcvrsorfvw" path="res://assets/audio/recoger_plato_comida.wav" id="5_dg4hp"]
 
 [node name="NivelComedor" type="Node2D" unique_id=329179824]
+y_sort_enabled = true
 script = ExtResource("1_y5xhu")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1633563494]
+texture_filter = 1
+offset_left = -224.0
+offset_top = -79.0
+offset_right = 1165.0
+offset_bottom = 706.0
+texture = ExtResource("2_k05xc")
 
 [node name="TimerLlegadas" type="Timer" parent="." unique_id=1901900850]
 wait_time = 3.5
 autostart = true
 
 [node name="ContenedorMesas" type="Control" parent="." unique_id=221057612]
+y_sort_enabled = true
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
@@ -26,34 +37,34 @@ offset_right = 65.0
 offset_bottom = 43.0
 
 [node name="ZonaPuerta" type="Button" parent="." unique_id=477020952]
-offset_left = 25.0
-offset_top = 110.0
-offset_right = 175.0
-offset_bottom = 225.0
+offset_left = 141.0
+offset_top = 175.0
+offset_right = 291.0
+offset_bottom = 290.0
 text = "PUERTA
 Clic: recibir"
 
 [node name="ZonaCocina" type="Button" parent="." unique_id=1855659979]
-offset_left = 965.0
-offset_top = 90.0
-offset_right = 1125.0
-offset_bottom = 190.0
+offset_left = 999.0
+offset_top = 268.0
+offset_right = 1129.0
+offset_bottom = 350.0
 text = "COCINA
 Tomar plato"
 
 [node name="ZonaLavaplatos" type="Button" parent="." unique_id=1196731737]
-offset_left = 965.0
-offset_top = 230.0
-offset_right = 1125.0
-offset_bottom = 330.0
+offset_left = 787.0
+offset_top = 446.0
+offset_right = 947.0
+offset_bottom = 546.0
 text = "LAVAPLATOS
 Clic: lavar"
 
 [node name="BtnDeshacer" type="Button" parent="." unique_id=92293805]
-offset_left = 965.0
-offset_top = 575.0
-offset_right = 1125.0
-offset_bottom = 620.0
+offset_left = 458.0
+offset_top = 587.0
+offset_right = 618.0
+offset_bottom = 632.0
 offset_transform_position = Vector2(965, 555)
 text = "Deshacer"
 
@@ -75,6 +86,12 @@ offset_right = 716.0
 offset_bottom = 360.0
 text = "¡TIEMPO AGOTADO!
 Clic para reintentar nivel"
+
+[node name="ContenedorPlatosCocina" type="Node2D" parent="." unique_id=1692164132]
+position = Vector2(1030, 312)
+
+[node name="EfectosLavaplatos" type="Node2D" parent="." unique_id=1529709314]
+position = Vector2(916, 480)
 
 [node name="MusicaComedor" type="AudioStreamPlayer" parent="." unique_id=935864256]
 stream = ExtResource("3_2ts2s")

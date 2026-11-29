@@ -33,7 +33,7 @@ func actualizar_vista(mesa: Mesa, destacada: bool = false) -> void:
 			
 		Mesa.Estado.OCUPADA:
 			var c: Comensal = mesa.comensal_actual
-			var tag_vip := "★ VIP" if c.prioridad == 0 else "Regular"
+			var tag_vip := "VIP" if c.prioridad == 0 else "Regular"
 			if destacada:
 				fondo.color = Color(0.92, 0.52, 0.12) # Naranja brillante: ¡Tienes su bandeja!
 			else:

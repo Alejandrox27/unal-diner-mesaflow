@@ -28,10 +28,10 @@ func actualizar_vista(comensal: Comensal, es_primero: bool) -> void:
 	# Resaltar al que encabeza la Cola FIFO (el único que pierde paciencia y entra primero)
 	if es_primero:
 		fondo.color = Color(0.28, 0.25, 0.14)
-		label_nombre.text = "▶ " + comensal.nombre + (" ★" if es_vip else "")
+		label_nombre.text = comensal.nombre + ("[VIP]" if es_vip else "")
 	else:
 		fondo.color = Color(0.15, 0.16, 0.20)
-		label_nombre.text = comensal.nombre + (" ★" if es_vip else "")
+		label_nombre.text = comensal.nombre + ("[VIP]" if es_vip else "")
 		
 	barra_paciencia.max_value = comensal.paciencia_max
 	barra_paciencia.value = comensal.paciencia_actual

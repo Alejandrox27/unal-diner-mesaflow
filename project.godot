@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="UNAL_diner"
+config/name="Unal Diner Mesaflow Main"
 run/main_scene="uid://b4vbs7ifm52fp"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
@@ -27,5 +27,3 @@ window/stretch/aspect="expand"
 [rendering]
 
 rendering_device/driver.windows="d3d12"
-renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"

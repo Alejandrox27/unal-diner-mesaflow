@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://cahdtesx2x7cd" path="res://scripts/ui/MesaVisual.gd" id="1_ambpr"]
 [ext_resource type="Texture2D" uid="uid://bmgxiunmun3hl" path="res://assets/MesasPrueba.png" id="2_el3l3"]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kqmrj"]
+size = Vector2(51, 30)
+
 [node name="MesaVisual" type="Control" unique_id=93241786]
 custom_minimum_size = Vector2(118, 120)
 layout_mode = 3
@@ -49,7 +52,13 @@ autowrap_mode = 2
 
 [node name="BarraPaciencia" type="ProgressBar" parent="." unique_id=1259690744]
 layout_mode = 0
-offset_left = 8.0
-offset_top = 88.0
-offset_right = 110.0
-offset_bottom = 115.0
+offset_left = 19.0
+offset_top = 105.0
+offset_right = 143.0
+offset_bottom = 132.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1216412885]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=230103235]
+position = Vector2(82.5, 106)
+shape = SubResource("RectangleShape2D_kqmrj")
